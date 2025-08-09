@@ -43,6 +43,7 @@ import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
 2. Разверните контракт с subscription ID в конструкторе
 3. Пополните контракт токенами для выплат
 4. Настройте лимиты ставок
+⚠️ НЕ ЗАБУДТЕ добавить адресс контракта в Consumers вашей subscription ID
 
 ## Использование
 
@@ -62,9 +63,6 @@ import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
 - `GameFinished` - игра завершена
 - `FundsWithdrawn` - средства выведены
 - `BetLimitsUpdated` - лимиты обновлены
-
-## Безопасность
-⚠️ **ВАЖНО**: Это тестовый контракт. Не используйте в продакшене без аудита.
 
 ## Лицензия
 MIT 
